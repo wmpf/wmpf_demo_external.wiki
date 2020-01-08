@@ -9,6 +9,12 @@
 
 不同的角色可能需要了解不同的内容：
 
+#### 硬件设备开发者
+1. 在 [https://wecooper.weixin.qq.com](https://wecooper.weixin.qq.com)注册账户，并申请绑定需要在硬件上运行的小程序
+<img  width = "600" src="https://github.com/kirozhao/wmpf_demo_external/blob/master/doc/image/wecooper-sign.png" alt="wecooper接入" align=center />
+
+2. 阅读[硬件注册步骤](https://github.com/kirozhao/wmpf_demo_external/wiki/%E7%A1%AC%E4%BB%B6%E6%B3%A8%E5%86%8C%E6%AD%A5%E9%AA%A4)。
+
 <img  width = "600" src="https://github.com/kirozhao/wmpf_demo_external/blob/master/doc/image/3.png" alt="架构图" align=center />
 
 
