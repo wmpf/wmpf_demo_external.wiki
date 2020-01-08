@@ -1,5 +1,3 @@
-## Q&A
-
 #### Wmpf-Demo
 ##### 1.启动小程序时是否每次都需要调用ActivateDevice,Authorize接口:
 ActivateDevice要用于对请求的三方App的鉴权，因此必须调用，建议是每次调用接口时若返回未激活错误码都重新走一遍激活接口，以及进程起来时激活。
