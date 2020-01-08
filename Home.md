@@ -22,7 +22,9 @@
 
 需要参考[WMPF Client Demo](https://github.com/kirozhao/wmpf_demo_external/tree/master/wmpf-demo)定制WMPF Client
 
-1. 在[微信开放平台](https://open.weixin.qq.com/)选择**移动应用开发**，申请hostAppId
+1. 在[微信开放平台](https://open.weixin.qq.com/)选择**移动应用开发**，申请**hostAppId**，并得到**HOST_APPSECRET**
+<img  width = "600" src="https://github.com/kirozhao/wmpf_demo_external/blob/master/doc/%E7%A1%AC%E4%BB%B6%E6%B3%A8%E5%86%8C%E6%AD%A5%E9%AA%A4/image/4.png" align=center />
+
 2. 在[Releases Page](https://github.com/kirozhao/wmpf_demo_external/releases)下载并安装最新版本的WMPF Server apk
 3. 在Android Studio中导入运行[wmpf-client-demo](https://github.com/kirozhao/wmpf_demo_external/tree/master/wmpf-demo)，并修改[Constants.kt](https://github.com/kirozhao/wmpf_demo_external/blob/master/wmpf-demo/app/src/main/java/com/tencent/luggage/demo/wxapi/Constants.kt)
 
