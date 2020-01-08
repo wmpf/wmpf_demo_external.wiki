@@ -67,6 +67,8 @@ object Api {
 在`activateDevice`方法中，发起了真正的请求。这里先组装`WMPFActivateDeviceRequest`，然后调用
 `WMPFBaseRequestHelper.checked()`对基本的字段进行检查，最后调用` WMPFIPCInvoker.invokeAsync<IPCInvokerTask_ActivateDevice, WMPFActivateDeviceRequest, WMPFActivateDeviceResponse>(task,request,response)`发起请求，请求的响应将在第三个参数中callback回来
 
+##### 更多示例代码可参考[该文档](https://developers.weixin.qq.com/doc/oplatform/Miniprogram_Frame/#%E5%85%AD%E3%80%81%E5%BC%80%E5%8F%91%E6%8C%87%E5%BC%95)
+
 ### Task清单
 
 * [IPCInvokerTask_ActivateDevice](#IPCInvokerTask_ActivateDevice)
