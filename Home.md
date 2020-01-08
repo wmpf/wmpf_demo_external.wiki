@@ -13,24 +13,24 @@
 
 ### 硬件设备开发者
 
-1. 在 [wecooper平台](https://wecooper.weixin.qq.com)注册账户，开通“小程序框架能力”，然后申请绑定需要在硬件上运行的小程序
+1. 在[微信开放平台](https://open.weixin.qq.com/)选择**移动应用开发**，申请**hostAppId**，并得到**HOST_APPSECRET**
+<img  width = "600" src="https://github.com/kirozhao/wmpf_demo_external/blob/master/doc/image/4.png" align=center />
+
+2. 在 [wecooper平台](https://wecooper.weixin.qq.com)注册账户，开通“小程序框架能力”，然后申请绑定需要在硬件上运行的小程序
 <img  width = "600" src="https://github.com/kirozhao/wmpf_demo_external/blob/master/doc/image/wecooper-sign.png" alt="wecooper接入" align=center />
 
-2. 阅读[硬件注册步骤](https://github.com/kirozhao/wmpf_demo_external/wiki/%E7%A1%AC%E4%BB%B6%E6%B3%A8%E5%86%8C%E6%AD%A5%E9%AA%A4)。获取`productId, keyVersion, deviceId, signature`。**productId**代表某一种产品，如微信相框，每个微信相框都有专属的**deviceId**和**signature**。这些参数将在后期用于激活设备
+3. 阅读[硬件注册步骤](https://github.com/kirozhao/wmpf_demo_external/wiki/%E7%A1%AC%E4%BB%B6%E6%B3%A8%E5%86%8C%E6%AD%A5%E9%AA%A4)。获取`productId, keyVersion, deviceId, signature`。**productId**代表某一种产品，如微信相框，每个微信相框都有专属的**deviceId**和**signature**。这些参数将在后期用于激活设备
 
-3. 阅读[后端文档](https://developers.weixin.qq.com/doc/oplatform/Miniprogram_Frame/deviceId.html)，并上传设备注册信息
+4. 阅读[后端文档](https://developers.weixin.qq.com/doc/oplatform/Miniprogram_Frame/deviceId.html)，并上传设备注册信息
 
 #### 设备软件开发者
 
 需要参考[WMPF Client Demo](https://github.com/kirozhao/wmpf_demo_external/tree/master/wmpf-demo)定制WMPF Client
 
-1. 在[微信开放平台](https://open.weixin.qq.com/)选择**移动应用开发**，申请**hostAppId**，并得到**HOST_APPSECRET**
-<img  width = "600" src="https://github.com/kirozhao/wmpf_demo_external/blob/master/doc/image/4.png" align=center />
-
-2. 在[Releases Page](https://github.com/kirozhao/wmpf_demo_external/releases)下载并安装最新版本的WMPF Server apk
-3. 在Android Studio中导入运行[wmpf-client-demo](https://github.com/kirozhao/wmpf_demo_external/tree/master/wmpf-demo)，并修改[Constants.kt](https://github.com/kirozhao/wmpf_demo_external/blob/master/wmpf-demo/app/src/main/java/com/tencent/luggage/demo/wxapi/Constants.kt)。该文件需要你填入**硬件设备开发者**获取到的`productId, keyVersion, deviceId, signature`和**设备软件开发者**在步骤1中获取到的`hostAppId, HOST_APPSECRET`
-4. 阅读[Service与Client的IPC交互协议](https://github.com/kirozhao/wmpf_demo_external/wiki/Service%E4%B8%8EClient%E7%9A%84IPC%E4%BA%A4%E4%BA%92%E5%8D%8F%E8%AE%AE)，了解如何与WMPF Service进行通信，并成功激活设备和launch你的小程序
-5. 修改定制你的WMPF Client
+1. 在[Releases Page](https://github.com/kirozhao/wmpf_demo_external/releases)下载并安装最新版本的WMPF Server apk
+2. 在Android Studio中导入运行[wmpf-client-demo](https://github.com/kirozhao/wmpf_demo_external/tree/master/wmpf-demo)，并修改[Constants.kt](https://github.com/kirozhao/wmpf_demo_external/blob/master/wmpf-demo/app/src/main/java/com/tencent/luggage/demo/wxapi/Constants.kt)。该文件需要你填入**硬件设备开发者**获取到的`productId, keyVersion, deviceId, signature`和**设备软件开发者**在步骤1中获取到的`hostAppId, HOST_APPSECRET`
+3. 阅读[Service与Client的IPC交互协议](https://github.com/kirozhao/wmpf_demo_external/wiki/Service%E4%B8%8EClient%E7%9A%84IPC%E4%BA%A4%E4%BA%92%E5%8D%8F%E8%AE%AE)，了解如何与WMPF Service进行通信，并成功激活设备和launch你的小程序
+4. 修改定制你的WMPF Client
 
 #### 小程序开发者
 
