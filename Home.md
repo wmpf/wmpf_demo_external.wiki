@@ -3,5 +3,4 @@
 * WMPF硬件需要注册使用：[硬件注册步骤](硬件注册步骤)
 * 后台API文档：[WMPF后台API](WMPF后台API)
 * 除了小程序已有的JSAPI，WMPF还拥有一组私有JSAPI，使用方法见文档：[WMPF私有JSAPI](WMPF私有JSAPI)
-* [微信人脸支付中转通道文档](微信人脸支付中转通道文档)
 * [Q&A](Q&A)
