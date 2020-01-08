@@ -18,21 +18,21 @@
 
 2. 阅读[硬件注册步骤](https://github.com/kirozhao/wmpf_demo_external/wiki/%E7%A1%AC%E4%BB%B6%E6%B3%A8%E5%86%8C%E6%AD%A5%E9%AA%A4)。获取`productId, keyVersion, deviceId, signature`。**productId**代表某一种产品，如微信相框，每个微信相框都有专属的**deviceId**和**signature**。这些参数将在后期用于激活设备
 
+3. 阅读[后端文档](https://developers.weixin.qq.com/doc/oplatform/Miniprogram_Frame/deviceId.html)，并上传设备注册信息
+
 #### 设备软件开发者
 
 需要参考[WMPF Client Demo](https://github.com/kirozhao/wmpf_demo_external/tree/master/wmpf-demo)定制WMPF Client
 
 1. 在[微信开放平台](https://open.weixin.qq.com/)选择**移动应用开发**，申请**hostAppId**，并得到**HOST_APPSECRET**
-<img  width = "600" src="https://github.com/kirozhao/wmpf_demo_external/blob/master/doc/%E7%A1%AC%E4%BB%B6%E6%B3%A8%E5%86%8C%E6%AD%A5%E9%AA%A4/image/4.png" align=center />
+<img  width = "600" src="https://github.com/kirozhao/wmpf_demo_external/blob/master/doc/image/4.png" align=center />
 
 2. 在[Releases Page](https://github.com/kirozhao/wmpf_demo_external/releases)下载并安装最新版本的WMPF Server apk
-3. 在Android Studio中导入运行[wmpf-client-demo](https://github.com/kirozhao/wmpf_demo_external/tree/master/wmpf-demo)，并修改[Constants.kt](https://github.com/kirozhao/wmpf_demo_external/blob/master/wmpf-demo/app/src/main/java/com/tencent/luggage/demo/wxapi/Constants.kt)
+3. 在Android Studio中导入运行[wmpf-client-demo](https://github.com/kirozhao/wmpf_demo_external/tree/master/wmpf-demo)，并修改[Constants.kt](https://github.com/kirozhao/wmpf_demo_external/blob/master/wmpf-demo/app/src/main/java/com/tencent/luggage/demo/wxapi/Constants.kt)。该文件需要你填入**硬件设备开发者**获取到的`productId, keyVersion, deviceId, signature`和**设备软件开发者**在步骤1中获取到的`hostAppId, HOST_APPSECRET`
+4. 阅读[Service与Client的IPC交互协议](https://github.com/kirozhao/wmpf_demo_external/wiki/Service%E4%B8%8EClient%E7%9A%84IPC%E4%BA%A4%E4%BA%92%E5%8D%8F%E8%AE%AE)，了解如何与WMPF Service进行通信，并成功激活设备和launch你的小程序
+5. 修改定制你的WMPF Client
 
 #### 内容承载小程序开发者
 
-* 使用WMPF涉及到权限的申请等步骤：[小程序开放框架接入文档](小程序开放框架接入文档Android)
-* Client和Service端通过IPC进行数据交互，协议见：[Service与Client的IPC交互协议](Service与Client的IPC交互协议)
-* WMPF硬件需要注册使用：[硬件注册步骤](硬件注册步骤)
-* 后台API文档：[WMPF后台API](WMPF后台API)
-* 除了小程序已有的JSAPI，WMPF还拥有一组私有JSAPI，使用方法见文档：[WMPF私有JSAPI](WMPF私有JSAPI)
-* [Q&A](Q&A)
+1. 阅读[WMPF专有接口](https://github.com/kirozhao/wmpf_demo_external/wiki/WMPF%E4%B8%93%E6%9C%89%E6%8E%A5%E5%8F%A3(JSAPI))，了解如何利用这些专有接口
+2. 调整代码，以适配目标设备尺寸
