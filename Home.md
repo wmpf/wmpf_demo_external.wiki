@@ -7,7 +7,7 @@
 
 * 硬件设备开发者
 * 设备软件开发者
-* 内容承载小程序开发者
+* 小程序开发者
 
 不同的角色需要了解不同的内容：
 
@@ -32,7 +32,7 @@
 4. 阅读[Service与Client的IPC交互协议](https://github.com/kirozhao/wmpf_demo_external/wiki/Service%E4%B8%8EClient%E7%9A%84IPC%E4%BA%A4%E4%BA%92%E5%8D%8F%E8%AE%AE)，了解如何与WMPF Service进行通信，并成功激活设备和launch你的小程序
 5. 修改定制你的WMPF Client
 
-#### 内容承载小程序开发者
+#### 小程序开发者
 
 1. 阅读[WMPF专有接口](https://github.com/kirozhao/wmpf_demo_external/wiki/WMPF%E4%B8%93%E6%9C%89%E6%8E%A5%E5%8F%A3(JSAPI))，了解如何利用这些专有接口
 2. 调整代码，以适配目标设备尺寸
