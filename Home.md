@@ -1,4 +1,4 @@
-**我们强烈建议首先阅读[微信小程序框架](https://developers.weixin.qq.com/doc/oplatform/Miniprogram_Frame/)
+**我们强烈建议首先阅读[微信小程序框架]文档(https://developers.weixin.qq.com/doc/oplatform/Miniprogram_Frame/)
 ，对WMPF接入会有很大的帮助**
 
 <img  width = "600" src="https://github.com/kirozhao/wmpf_demo_external/blob/master/doc/image/3.png" alt="架构图" align=center />
