@@ -11,7 +11,7 @@
 
 不同的角色需要了解不同的内容：
 
-### 硬件设备开发者
+#### 硬件设备开发者
 
 1. 在[微信开放平台](https://open.weixin.qq.com/)选择**移动应用开发**，申请**hostAppId**，并得到**HOST_APPSECRET**
 <img  width = "600" src="https://github.com/kirozhao/wmpf_demo_external/blob/master/doc/image/4.png" align=center />
