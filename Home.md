@@ -13,7 +13,7 @@
 
 #### 硬件设备开发者
 
-1. 在[微信开放平台](https://open.weixin.qq.com/)选择**移动应用开发**，申请**hostAppId**，并得到**HOST_APPSECRET**
+1. 在[微信开放平台](https://open.weixin.qq.com/)选择**移动应用开发**，申请**hostAppId**，并得到**AppSecret**
 <img  width = "600" src="https://github.com/kirozhao/wmpf_demo_external/blob/master/doc/image/4.png" align=center />
 
 2. 在 [wecooper平台](https://wecooper.weixin.qq.com)注册账户，开通“小程序框架能力”，然后申请绑定需要在硬件上运行的小程序
