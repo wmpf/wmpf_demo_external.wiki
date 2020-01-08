@@ -1,5 +1,3 @@
-## Service与Client的IPC交互协议
-
 和WMPF-Client-demo一样，你需要集成wmpf-cli.aar，才能顺利的和WMPF-Service交互。wmpf-cli.aar中集成了交互的数据类，序列化工具，IPC调用能力
 
 ### 交互模型
