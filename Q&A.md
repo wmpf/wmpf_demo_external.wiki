@@ -50,11 +50,13 @@ notifyBackgroundMusic用于监听小程序背景音频状态变化，如音频�
 
 ##### 12.小程序scanCode接口支持第三方提供扫码界面，处理扫码逻辑后返回给wmpf，具体步骤如下:
 a.接入方需提供一个Action为com.tencent.wmpf.action.WMPF_SCAN_CODE的可被外界访问到的Activity，这个Ativity会在wmpf中调用scanCode接口后被调起
+
 b.接入方需要在此Activity接收扫码的参数，参数位于Intent的Extra中，参数如下
 Extra Data: key_time_stamp：类型 long, 调用时间戳
             key_token：类型 string，调用验证，格式为MD5(appid + "_" + time_stamp)
             key_only_from_camera：类型 boolean，是否只能从相机扫码，不允许从相册选择图片，默认false
             key_scan_type：类型 StringArray，扫码类型，默认['barCode', 'qrCode']，可选值barCode，qrCode，datamatrix，pdf417
+
 c.当扫码完成，并且处理完扫码结果后，需要将结果以setResult(code, resultIntent)的形式回传给wmpf框架，注意这里需要处理两个情景，扫码流程成功setResult(RESULT_OK, resultIntent)和扫码流程中断setResult(RESULT_CANCELED, resultIntent)。resultIntent中需要带上扫码结果数据，存放在Extra中。参数如下
 Extra Data: key_scan_result_code_type：类型 string, 扫码类型，可选值QR_CODE，AZTEC，CODABAR，CODE_39，CODE_93，CODE_128，DATA_MATRIX，EAN_8，EAN_13，ITF，MAXICODE，PDF_417，RSS_14，RSS_EXPANDED，UPC_A，UPC_E，UPC_EAN_EXTENSION
             key_scan_result：类型 string，扫码结果
