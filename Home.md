@@ -1,7 +1,7 @@
 **我们强烈建议首先阅读[微信小程序框架文档](https://developers.weixin.qq.com/doc/oplatform/Miniprogram_Frame/)
 ，了解基本概念和流程**
 
-<img  width = "600" src="https://github.com/wmpf/wmpf_demo_external/blob/master/doc/image/3.png" alt="架构图" align=center />
+<img  width = "600" src="./image/arch_with_role.png" alt="架构图" align=center />
 
 如图所示，WMPF接入方可以划分为
 
