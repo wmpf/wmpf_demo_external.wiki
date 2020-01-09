@@ -27,7 +27,7 @@
 
 需要参考[WMPF Client Demo](https://github.com/wmpf/wmpf_demo_external/tree/master/wmpf-demo)定制WMPF Client
 
-1. 在[Releases Page](https://github.com/wmpf/wmpf_demo_external/releases)下载并安装最新版本的WMPF Server apk
+1. 在[Releases Page](https://github.com/wmpf/wmpf_demo_external/releases)下载并安装最新版本的WMPF Service apk
 2. 在Android Studio中导入运行[wmpf-client-demo](https://github.com/wmpf/wmpf_demo_external/tree/master/wmpf-demo)，并修改[Constants.kt](https://github.com/wmpf/wmpf_demo_external/blob/master/wmpf-demo/app/src/main/java/com/tencent/luggage/demo/wxapi/Constants.kt)。该文件需要你填入**硬件设备开发者**获取到的`productId, keyVersion, deviceId, signature`和**设备软件开发者**在步骤1中获取到的`hostAppId, HOST_APPSECRET`
 3. 阅读[Service与Client的IPC交互协议](https://github.com/wmpf/wmpf_demo_external/wiki/Service%E4%B8%8EClient%E7%9A%84IPC%E4%BA%A4%E4%BA%92%E5%8D%8F%E8%AE%AE)，了解如何与WMPF Service进行通信，并成功激活设备和launch你的小程序
 4. 修改定制你的WMPF Client
