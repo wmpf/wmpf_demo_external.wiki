@@ -16,7 +16,7 @@ ps:绑定流程见内测文档.
 <br>
 
 ##### 4.调用LaunchWxaApp超时，未响应:
-一般是小程序框架服务未正确启动，导致无法响应，可监听IPCInvokeCallbackEx相关失败回调并兜底调用LaunchWxaApp.
+一般是WMPF Service未正确启动，导致无法响应，可监听IPCInvokeCallbackEx相关失败回调并兜底调用LaunchWxaApp.
 <br>
 
 ##### 5.manageBackgroundMusic和notifyBackgroundMusic区别:
