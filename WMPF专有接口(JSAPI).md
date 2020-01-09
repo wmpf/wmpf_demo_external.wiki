@@ -1,22 +1,3 @@
-## 推送消息
-
-- [获取PushToken](#getWmpfPushToken)
-
-### getWmpfPushToken
-
-获取消息PushToken
-
-### 调用参数
-无参数
-
-### 返回参数
-
-| 参数   | 类型           | 说明 |
-| ---- | -------------- | -------- |
-|  token   | String |  可用于推送消息的token        |
-|errMsg|string|成功：ok，错误：详细信息|
-
-
 ## 硬件接口
 
 - [打印机](#printer)
