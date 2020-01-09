@@ -1,4 +1,4 @@
-**我们强烈建议首先阅读[微信小程序硬件框架文档](https://developers.weixin.qq.com/doc/oplatform/Miniprogram_Frame/)
+**我们强烈建议首先阅读[微信小程序框架文档](https://developers.weixin.qq.com/doc/oplatform/Miniprogram_Frame/)
 ，了解基本概念和流程**
 
 <img  width = "600" src="./image/arch_with_role.png" alt="架构图" align=center />
@@ -16,7 +16,7 @@
 1. 在[微信开放平台](https://open.weixin.qq.com/)选择**移动应用开发**，申请**hostAppId**，并得到**AppSecret**
 <img  width = "600" src="./image/sign.png" align=center />
 
-2. 在 [wecooper平台](https://wecooper.weixin.qq.com)注册账户，开通“小程序硬件框架能力”，然后申请绑定需要在硬件上运行的小程序
+2. 在 [wecooper平台](https://wecooper.weixin.qq.com)注册账户，开通“小程序框架能力”，然后申请绑定需要在硬件上运行的小程序
 <img  width = "600" src="./image/wecooper-sign.png" alt="wecooper接入" align=center />
 
 3. 阅读[硬件注册步骤](https://github.com/wmpf/wmpf_demo_external/wiki/%E7%A1%AC%E4%BB%B6%E6%B3%A8%E5%86%8C%E6%AD%A5%E9%AA%A4)。获取`productId, keyVersion, deviceId, signature`。**productId**代表某一种产品，如微信相框，每个微信相框都有专属的**deviceId**和**signature**。这些参数将在后期用于激活设备
