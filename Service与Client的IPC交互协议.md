@@ -120,7 +120,7 @@ object Api {
 | ----  | -------- |
 |ticket| 临时票据, 生成方式见[文档](https://developers.weixin.qq.com/doc/oplatform/Mobile_App/WeChat_Login/Login_via_Scan.html)或者代码 |
 |appId| 移动应用的AppId,[微信开放平台](https://open.weixin.qq.com)申请 |
-|scope| 标识申请权限|
+|scope| 标识申请权限，这里的scope填`"snsapi_userinfo,snsapi_runtime_apk"`即可|
 
 ##### 返回参数
 
