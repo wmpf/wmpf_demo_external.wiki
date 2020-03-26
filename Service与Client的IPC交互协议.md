@@ -195,7 +195,7 @@ object Api {
 | appId | 小程序的appId |
 |isNativeView| 是否需要NativeView |
 | path | 要启动的小程序的页面路径 |
-|appType|0:正式版 1:开发版|
+|appType|0:正式版 1:开发版[a.k.a测试版] 2:体验版|
 |forceRequestFullscreen|true则强制小程序全屏运行|
 
 ##### 返回参数
