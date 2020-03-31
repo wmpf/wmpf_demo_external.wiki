@@ -1,3 +1,5 @@
+开发者可以注入自己的`jsapi`
+
 # 前端部分
 ## wmpf.Channel.invoke(Object object)
 触发 第三方服务 指令。
