@@ -1,4 +1,4 @@
-开发者可以注入自己的`jsapi`
+//todo demo示例
 
 # 前端部分
 ## wmpf.Channel.invoke(Object object)
