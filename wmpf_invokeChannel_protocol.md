@@ -10,8 +10,8 @@
 | ---- | ---- | ------ | -------- | ---- | -------- |
 | command   | String | | 是  | 小程序经wmpf透传给第三方app的指令名    | 
 | data      | Object | | 否  | 小程序经wmpf透传给第三方app的指令参数  | 
-| success | function |  | 否 | 接口调用成功的回调函数 |  |
-| fail | function |  | 否 | 接口调用失败的回调函数 |  |
+| success | function |  | 否 | 接口调用成功的回调函数 |  
+| fail | function |  | 否 | 接口调用失败的回调函数 |  
 | complete | function |  | 否 | 接口调用结束的回调函数（调用成功、失败都会执行） |  
 
 ### 示例代码
