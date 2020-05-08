@@ -1,3 +1,6 @@
+
+demo代码见PR[#57](https://github.com/wmpf/wmpf_demo_external/pull/57/files)
+
 # 前端部分
 ## wmpf.Channel.invoke(Object object)
 触发 第三方服务 指令。
