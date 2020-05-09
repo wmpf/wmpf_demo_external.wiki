@@ -1,3 +1,4 @@
+> 1.0.1及以上版本支持，版本过低请[更新](https://github.com/wmpf/wmpf_demo_external/releases)
 
 demo代码见PR[#57](https://github.com/wmpf/wmpf_demo_external/pull/57/files)
 
