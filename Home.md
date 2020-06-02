@@ -18,7 +18,7 @@
 <img  width = "600" src="./image/app_sign_in.png" align=center />
 
 2. 在 [wecooper平台](https://wecooper.weixin.qq.com)注册账户，开通“小程序硬件框架能力”，然后申请绑定需要在硬件上运行的小程序
-<img  width = "600" src="./image/wecooper-sign.png" alt="wecooper接入" align=center />
+<img  width = "600" src="./image/wecooper-sign.png" alt="wecooper接入" align=center />，注册完成后系统会分配`productId`
 
 3. 阅读[硬件注册步骤](https://github.com/wmpf/wmpf_demo_external/wiki/%E7%A1%AC%E4%BB%B6%E6%B3%A8%E5%86%8C%E6%AD%A5%E9%AA%A4)。获取`productId, keyVersion, deviceId, signature`。**productId**代表某一种产品，如微信相框，每个微信相框都有专属的**deviceId**和**signature**，也就是说出厂的每台微信相框**productId**可以相同，但不可以有相同的**deviceId**和**signature**。**deviceId**和**signature**切不可一码多机共用。**deviceId**和**signature**不一定要hard code在代码中，可以根据机器sn码动态生成，也可以动态下发，保证唯一性即可。`productId, keyVersion, deviceId, signature`这些参数将在后期用于激活设备
 
