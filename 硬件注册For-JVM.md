@@ -5,7 +5,7 @@
    - com.squareup.okhttp3:okhttp:4.7.2
    - com.google.code.gson:gson:2.8.6
    - org.jetbrains.kotlin:kotlin-stdlib-common:1.3.72
-4. 参考示例代码
+4. 参考示例代码，完成设备注册工作
 
 ```kotlin
 class SampleTestsJVM {
