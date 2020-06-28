@@ -1,5 +1,7 @@
 1. 确认你的本机环境有OpenSSL
-2. 集成[wmpf-signup-device-multi-platform-util-jvm-0.0.1.jar](https://github.com/wmpf/wmpf_demo_external/blob/master/assets/wmpf-signup-device-multi-platform-util-jvm-0.0.1.jar?raw=true)到你的项目，如果还需要源码可以集成[wmpf-signup-device-multi-platform-util-jvm-0.0.1-sources.jar](https://github.com/wmpf/wmpf_demo_external/blob/master/assets/wmpf-signup-device-multi-platform-util-jvm-0.0.1-sources.jar?raw=true)
+2. 集成[wmpf-signup-device-multi-platform-util-jvm-0.0.1.jar](https://github.com/wmpf/wmpf_demo_external/blob/master/assets/wmpf-signup-device-multi-platform-util-jvm-0.0.1.jar?raw=true)到你的项目，如果还需要源码可以集成[wmpf-signup-device-multi-platform-util-jvm-0.0.1-sources.jar](https://github.com/wmpf/wmpf_demo_external/blob/master/assets/wmpf-signup-device-multi-platform-util-jvm-0.0.1-sources.jar?raw=true)，你也可以根据下方的地址和命令自己编译该工具 
+   - 源码: https://github.com/wmpf/wmpf_demo_external/tree/master/wmpf-activate-util
+   - 编译发布到maven local: `./gradlew publishtomavenlocal`
 3. 在你的项目中依赖这些程序
    - org.jetbrains.kotlin:kotlin-stdlib-jdk8:1.3.72
    - com.squareup.okhttp3:okhttp:4.7.2
