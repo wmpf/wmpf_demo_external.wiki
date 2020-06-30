@@ -18,8 +18,7 @@ class SampleTestsJVM {
         WmpfDeviceSignUpUtil.workingDir = System.getProperty("java.io.tmpdir")
         // 1. 生成公私钥
         // 如果你已经有一对公私钥，分别将公私钥的文件名命名为wmpfPublicKeyPath.key和wmpfPrivateKeyPath.key，放在workingDir下面即可，脚本会自动读取
-        // 公钥会被命名为：$workingDir/wmpfPrivateKeyPath.key
-        // 私钥会被命名为：$workingDir/wmpfPublicKeyPath.key
+        // 如果workingDir下没有找到公私钥，脚本会自动生成一组
         val (privateKey, publicKey) = WmpfDeviceSignUpUtil.getPrivateKeyPublicKeyPair()
         println("public key = [$publicKey]")
         val productId = "your-product-id-from-we-cooper"
