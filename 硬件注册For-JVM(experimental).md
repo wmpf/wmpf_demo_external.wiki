@@ -17,7 +17,7 @@ class SampleTestsJVM {
         // 0. 设置该脚本的工作目录
         WmpfDeviceSignUpUtil.workingDir = System.getProperty("java.io.tmpdir")
         // 1. 生成公私钥
-        // 如果你已经有一对公私钥，重命名为<wmpfPrivateKeyPath.key,wmpfPublicKeyPath.key>，放在workingDir下面即可
+        // 如果你已经有一对公私钥，分别将公私钥的文件名命名为wmpfPublicKeyPath.key和wmpfPrivateKeyPath.key，放在workingDir下面即可，脚本会自动读取
         // 公钥会被命名为：$workingDir/wmpfPrivateKeyPath.key
         // 私钥会被命名为：$workingDir/wmpfPublicKeyPath.key
         val (privateKey, publicKey) = WmpfDeviceSignUpUtil.getPrivateKeyPublicKeyPair()
