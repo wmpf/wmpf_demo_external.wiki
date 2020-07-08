@@ -7,7 +7,22 @@
    - com.squareup.okhttp3:okhttp:4.7.2
    - com.google.code.gson:gson:2.8.6
    - org.jetbrains.kotlin:kotlin-stdlib-common:1.3.72
-4. 参考示例代码，完成设备注册工作
+
+4. 仅运行下方示例代码的第0步和第1步，获得公私钥，将公钥文件上传到[wecooper平台](https://wecooper.weixin.qq.com/biz/index.xhtml#/cooperation/?_k=bs0n0b)并获得KeyVersion
+
+需要上传的公钥格式如下：
+
+```base
+-----BEGIN PUBLIC KEY-----
+<BASE64 ENCODED DATA>
+-----END PUBLIC KEY-----
+```
+
+![Alt text](./image/upload_key.png)
+
+5. 在wecooper平台获取到model-name和product-id
+
+6. 参考示例代码，完成后续步骤
 
 ```kotlin
 class SampleTestsJVM {
