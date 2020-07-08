@@ -38,7 +38,7 @@ class SampleTestsJVM {
         println("public key = [$publicKey]")
         val productId = "your-product-id-from-we-cooper"
         val deviceId = "your-customized-device-id"
-        // todo 上传公钥到wecooper
+        // TODO 上传公钥到wecooper平台
         // 2. 获取Signature
         val signature = WmpfDeviceSignUpUtil.getSignature(
             productId,
