@@ -197,7 +197,7 @@ object Api {
 | path | 要启动的小程序的页面路径 |
 |appType|0:正式版 1:开发版[a.k.a测试版] 2:体验版|
 |forceRequestFullscreen|true则强制小程序全屏运行|
-|landscapeMode|WMPF1.0.1起支持 0:和微信行为保持一致;1:允许横屏铺满显示，忽略小程序的pageOrientation配置;2:强制横屏并居中以16:9显示，忽略pageOrientation配置|
+|landscapeMode|WMPF1.0.1起支持 0:和微信行为保持一致;1:和微信行为保持一致，但允许在请求pageOrientation失败的情况下展示小程序;2:强制横屏并居中以16:9显示，忽略pageOrientation配置|
 
 ##### 返回参数
 
