@@ -28,27 +28,19 @@ notifyBackgroundMusic用于监听小程序背景音频状态变化，如音频�
 小程序中调用wx.logout即可.
 <br>
 
-##### 7.小程序运行过程中，调用wx.login无效:
-检查是否调用了AuthorizeNoLogin，允许运行中登录.
-<br>
-
-##### 8.调用接口报invokeToken err错误:
+##### 7.调用接口报invokeToken err错误:
 首先需要调用activateDevice接口，并利用InvokeTokenHelper.initInvokeToken保存在本地,每次请求需要带上.
 <br>
 
-##### 9.二维码登录页面，二维码显示不出来:
-检查Authorize or AuthorizeNoLogin传入的参数是否正确.
-<br>
-
-##### 10.IPCInvoker not initialize:
+##### 8.IPCInvoker not initialize:
 检查接入App Application是否有继承WMPFApplication.
 <br>
 
-##### 11.预载时机:
+##### 9.预载时机:
 预载一次即可，若重复调用会重新预载，结合自身业务调用即可，建议一般使用完一个小程序即可在空闲时机去做预载
 <br>
 
-##### 12.小程序scanCode接口支持第三方提供扫码界面，处理扫码逻辑后返回给wmpf，具体步骤如下:
+##### 10.小程序scanCode接口支持第三方提供扫码界面，处理扫码逻辑后返回给wmpf，具体步骤如下:
 a.接入方需提供一个Action为com.tencent.wmpf.action.WMPF_SCAN_CODE的可被外界访问到的Activity，这个Ativity会在wmpf中调用scanCode接口后被调起
 
 b.接入方需要在此Activity接收扫码的参数，参数位于Intent的Extra中，参数如下
@@ -65,7 +57,7 @@ Extra Data: key_scan_result_code_type：类型 string, 扫码类型，可选值Q
 特殊场景说明：如果接入方的扫码界面被调起，但是由于一些原因无法完成扫码需求，需要回到wmpf自带的扫码界面进行接下来的流程，可以将resultCode置为-2，即setResult(-2)，这样将会在退出接入方被调起的扫码界面后回到wmpf自带的扫码界面
 <br>
 
-##### 13.小程序二维码登录后，接入方App能否拿到扫码用户的身份信息:
+##### 11.小程序二维码登录后，接入方App能否拿到扫码用户的身份信息:
 Authorize接口会返回oauthCode，即可走原流程获取相关信息，具体代码见示例Demo MainActivity中的实现.
 <br>
 
