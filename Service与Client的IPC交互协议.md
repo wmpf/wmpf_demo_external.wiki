@@ -75,7 +75,6 @@ object Api {
 * [IPCInvokerTask_Authorize](#IPCInvokerTask_Authorize)
 * [IPCInvokerTask_NotifyActivateDevice](#IPCInvokerTask_NotifyActivateDevice)
 * [IPCInvokerTask_Deauthorize](#IPCInvokerTask_Deauthorize)
-* [IPCInvokerTask_AuthorizeNoLogin](#IPCInvokerTask_AuthorizeNoLogin)
 * [IPCInovkerTask_SetPushMsgCallback](#IPCInovkerTask_SetPushMsgCallback)
 * [IPCInvokerTask_LaunchWxaApp](#IPCInvokerTask_LaunchWxaApp)
 * [IPCInvokerTask_LaunchWxaAppByQrCode](#IPCInvokerTask_LaunchWxaAppByQrCode)
@@ -118,9 +117,7 @@ object Api {
 
 | 参数              | 说明 |
 | ----  | -------- |
-|ticket| 临时票据, 生成方式见[文档](https://developers.weixin.qq.com/doc/oplatform/Mobile_App/WeChat_Login/Login_via_Scan.html)或者代码 |
-|appId| 移动应用的AppId,[微信开放平台](https://open.weixin.qq.com)申请 |
-|scope| 标识申请权限，这里的scope填`"snsapi_userinfo,snsapi_runtime_apk"`即可|
+|needOauthCode| 是否需要微信登录凭据。默认为false，若为true,需确认该hostAppid是否有开发者资质，否则无效 |
 
 ##### 返回参数
 
@@ -153,22 +150,6 @@ object Api {
 | 参数              | 说明 |
 | ----  | -------- |
 |isActive| 是否已成功激活 |
-
-#### IPCInvokerTask_AuthorizeNoLogin
-
-用于小程序运行中授权登录
-
-##### 调用参数
-
-| 参数              | 说明 |
-| ----  | -------- |
-|ticket| 临时票据, 生成方式见[文档](https://developers.weixin.qq.com/doc/oplatform/Mobile_App/WeChat_Login/Login_via_Scan.html)或者代码 |
-|appId| 移动应用的AppId,[微信开放平台](https://open.weixin.qq.com)申请 |
-|scope| 用户授权的作用域，使用逗号','分隔|
-
-##### 返回参数
-
-无参数
 
 #### IPCInovkerTask_SetPushMsgCallback
 
