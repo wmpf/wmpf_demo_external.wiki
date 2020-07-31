@@ -404,6 +404,6 @@ object Api {
 #### 错误信息 errMsg
 
 ##### 注：出现问题时强烈建议 
-##### 1.关注errCode, errMsg自行定位原因，其中若是支付相关接口出现问题，先根据errMsg中相[关支付错误码](https://pay.weixin.qq.com/wiki/doc/wxfacepay/develop/sdk-android.html#公共错误码)自行定位原因;
+##### 1.关注errCode, errMsg自行定位原因，其中若是支付相关接口出现问题，先根据errMsg中相关[支付错误码](https://pay.weixin.qq.com/wiki/doc/wxfacepay/develop/sdk-android.html#公共错误码)自行定位原因;
 ##### 2.关注Q&A，查看是否有相似的问题和解决方案: 如Authorize报错errMsg为10006，即无权限.
 ##### 3.反馈给官方同学时带上errType, errCode, errMsg 以及 日志.
