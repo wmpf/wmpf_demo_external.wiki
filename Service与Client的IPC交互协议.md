@@ -72,7 +72,10 @@ object Api {
 ### Task清单
 
 * [IPCInvokerTask_ActivateDevice](#IPCInvokerTask_ActivateDevice)
+* [IPCInvokerTask_ActiveStatus](#IPCInvokerTask_ActiveStatus)
 * [IPCInvokerTask_Authorize](#IPCInvokerTask_Authorize)
+* [IPCInvokerTask_AuthorizeStatus](#IPCInvokerTask_AuthorizeStatus)
+* [IPCInvokerTask_AuthorizeByWxFacePay](#IPCInvokerTask_AuthorizeByWxFacePay)
 * [IPCInvokerTask_NotifyActivateDevice](#IPCInvokerTask_NotifyActivateDevice)
 * [IPCInvokerTask_Deauthorize](#IPCInvokerTask_Deauthorize)
 * [IPCInovkerTask_SetPushMsgCallback](#IPCInovkerTask_SetPushMsgCallback)
@@ -82,6 +85,7 @@ object Api {
 * [IPCInvokerTask_ManageBackgroundMusic](#IPCInvokerTask_ManageBackgroundMusic)
 * [IPCInvokerTask_NotifyBackgroundMusic](#IPCInvokerTask_NotifyBackgroundMusic)
 * [IPCInvokerTask_PreloadRuntime](#IPCInvokerTask_PreloadRuntime)
+* [IPCInvokerTask_InitGlobalConfig](#IPCInvokerTask_InitGlobalConfig)
 
 ### Task文档
 
@@ -108,6 +112,20 @@ object Api {
 | ----  | -------- |
 |  invokeToken    |调用凭证，用于后续操作|
 
+#### IPCInvokerTask_ActiveStatus
+
+判断设备是否激活，建议激活前调用该接口检查，避免重复激活耗时
+
+##### 调用参数
+
+无参数
+
+##### 返回参数
+
+| 参数              | 说明 |
+| ----  | -------- |
+|  isActive    |设备是否激活|
+
 
 #### IPCInvokerTask_Authorize
 
@@ -124,6 +142,21 @@ object Api {
 | 参数              | 说明 |
 | ----  | -------- |
 |oauthCode| 微信登录授权凭据，详细见[文档](https://developers.weixin.qq.com/doc/oplatform/Mobile_App/WeChat_Login/Development_Guide.html) |
+
+#### IPCInvokerTask_AuthorizeStatus
+
+判断设备是否存在用户登录
+
+##### 调用参数
+
+无参数
+
+##### 返回参数
+
+| 参数              | 说明 |
+| ----  | -------- |
+|isAuthorize|设备是否存在用户激活|
+
 
 #### IPCInvokerTask_Deauthorize
 
@@ -258,6 +291,20 @@ object Api {
 ##### 调用参数
 
 无参数
+
+##### 返回参数
+
+无参数
+
+#### IPCInvokerTask_InitGlobalConfig
+
+设置Wmpf全局配置 现支持a.配置小程序登出or关闭行为
+
+##### 调用参数
+
+| 参数              | 说明 |
+| ----  | -------- |
+| globalConfigJson | json字符串格式: a.closeButtonActionType 控制点击关闭按钮行为 1为弹出登出or关闭选择框，2为直接登出，3直接关闭 |
 
 ##### 返回参数
 
