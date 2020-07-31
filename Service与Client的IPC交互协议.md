@@ -364,3 +364,46 @@ object Api {
 ##### 返回参数
 
 无参数
+
+### TaskError 错误信息
+
+详细见代码TaskError.java
+
+#### 错误类型 errType
+| 值 | 说明 |
+| ----  | -------- |
+| ErrType_OK 0 | 正常 |
+| ErrType_NORMAL 1 | 根据errCode,errMsg定位,参考具体错误码可自行解决 |
+| ErrType_WMPF 2 | WMPF客户端内部错误，提供日志(sdcard/Android/data/com.tencent.wmpf/files/xlog)并反馈给官方同学辅助解决 |
+| ErrType_WMPF_SERVER | WMPF服务端内部错误，提供日志(sdcard/Android/data/com.tencent.wmpf/files/xlog)并反馈给官方同学辅助解决 |
+| ErrType_WXPAY | 根据errCode,errMsg定位or反馈错误信息给相关同学辅助解决 |
+
+#### 错误码 errCode
+| 值 | 说明 |
+| ----  | -------- |
+| 0 | 正常 |
+| -1 | WMPF内部错误，提供日志(sdcard/Android/data/com.tencent.wmpf/files/xlog)并反馈给官方同学辅助解决 |
+| 10002 | 已废弃,请更新wmpf至1.0.3以上 |
+| 10003 | 已废弃,请更新wmpf至1.0.3以上 |
+| 10004 | 已废弃,请更新wmpf至1.0.3以上 |
+| 10005 | 启动开发版or体验版小程序时需提前登录 |
+| 10006 | 未激活，请重新激活 |
+| 10007 | 调用参数不正确，请检查参数 |
+| 10008 | wmpf版本过低，请更新wmpf |
+| 10009 | 包名获取失败，请确认是否安装wmpf |
+| 10010 | 未设置invokeToken, 参考demo代码(包含Activatedevice回包存储invokenToken & Application进程初始化存储invokeToken的逻辑) |
+| 10011 | 用户取消，如取消登录等 |
+| 10012 | 激活失败，提供日志(sdcard/Android/data/com.tencent.wmpf/files/xlog)并反馈给相关同学辅助解决 |
+| 10013 | 激活超时，请重新激活 or 提供日志(sdcard/Android/data/com.tencent.wmpf/files/xlog)并反馈给相关同学辅助解决 |
+| 10014 | 激活签名错误，请根据硬件注册文档自行检查 |
+| 10015 | 激活签名错误，请根据硬件注册文档自行检查 |
+| 10016 | 激活签名错误，请根据硬件注册文档自行检查：签名解码失败 |
+| 10017 | 激活失败，请根据硬件注册文档自行检查：a.确认是否调用addDevice接口绑定设备 b.确认是否在wecooper上绑定过小程序 |
+| 10018 | 激活失败，支付设备，确认是否安装IoT相关apk |
+
+#### 错误信息 errMsg
+
+##### 注：出现问题时强烈建议 
+##### 1.关注errCode, errMsg自行定位原因，其中若是支付相关接口出现问题，先根据errMsg中相[关支付错误码](https://pay.weixin.qq.com/wiki/doc/wxfacepay/develop/sdk-android.html#公共错误码)自行定位原因;
+##### 2.关注Q&A，查看是否有相似的问题和解决方案: 如Authorize报错errMsg为10006，即无权限.
+##### 3.反馈给官方同学时带上errType, errCode, errMsg 以及 日志.
