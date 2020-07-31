@@ -4,10 +4,11 @@ ActivateDevice要用于对请求的三方App的鉴权，因此必须调用，建
 Authorize用于小程序登录，登录后小程序调用wx.login能拿到正确的code，从而获取到用户相关信息，接入方可根据场景决定是否需要调用此接口。
 <br>
 
-##### 2.替换移动应用AppId后,OpenSdkTestUtil相关调用异常:
-检查appid和appsecret是否匹配，该流程复用的是线上获取accessToken和sdkTicket的流程，可搜索相关代码参考.
-ps:(重点)示例代码为了演示将该appsecret放于客户端，接入app应把该流程移到服务端，避免风险。
-<br>
+##### 2.小程序调用Authorize or AuthorizeByWxFacePay接口后报错，登陆失败，errMsg包含错误码10006.
+应用无小程序登录权限
+a.检查wecooper上是否有注册过对应deviceId的设备，可通过查询设备状态确认；
+b.若未查询找到相关设备or查询参数有误，请重新调用addDevice注册设备，并填入**正确**的deviceId以及modelName.
+ps:支付设备的modelName请在商户支付商户平台查找
 
 ##### 3.替换移动应用AppId后，启用小程序异常:
 开发版小程序和体验版小程序，检查是否提前登录；
@@ -24,16 +25,16 @@ manageBackgroundMusic用于跳进小程序背景音频管理页面,并且能获�
 notifyBackgroundMusic用于监听小程序背景音频状态变化，如音频播放暂停，恢复等，重复监听会覆盖上次调用.具体可见示例Demo Api
 <br>
 
-##### 6.小程序运行过程中，能否退出登录:
-小程序中调用wx.logout即可.
-<br>
-
-##### 7.调用接口报invokeToken err错误:
+##### 6.调用接口报invokeToken err错误:
 首先需要调用activateDevice接口，并利用InvokeTokenHelper.initInvokeToken保存在本地,每次请求需要带上.
 <br>
 
-##### 8.IPCInvoker not initialize:
+##### 7.IPCInvoker not initialize:
 检查接入App Application是否有继承WMPFApplication.
+<br>
+
+##### 8.小程序二维码登录后，接入方App能否拿到扫码用户的身份信息:
+Authorize接口会返回oauthCode，即可走原流程获取相关信息，具体代码见示例Demo MainActivity中的实现.
 <br>
 
 ##### 9.预载时机:
@@ -57,9 +58,11 @@ Extra Data: key_scan_result_code_type：类型 string, 扫码类型，可选值Q
 特殊场景说明：如果接入方的扫码界面被调起，但是由于一些原因无法完成扫码需求，需要回到wmpf自带的扫码界面进行接下来的流程，可以将resultCode置为-2，即setResult(-2)，这样将会在退出接入方被调起的扫码界面后回到wmpf自带的扫码界面
 <br>
 
-##### 11.小程序二维码登录后，接入方App能否拿到扫码用户的身份信息:
-Authorize接口会返回oauthCode，即可走原流程获取相关信息，具体代码见示例Demo MainActivity中的实现.
+##### 11.替换移动应用AppId后,OpenSdkTestUtil相关调用异常:
+检查appid和appsecret是否匹配，该流程复用的是线上获取accessToken和sdkTicket的流程，可搜索相关代码参考.
+ps:(重点)示例代码为了演示将该appsecret放于客户端，接入app应把该流程移到服务端，避免风险。
 <br>
+
 
 #### 设备激活&硬件注册流程
 
