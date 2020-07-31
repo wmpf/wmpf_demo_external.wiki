@@ -114,6 +114,7 @@ object Api {
 | ----  | -------- |
 |  invokeToken    |调用凭证，用于后续操作|
 
+
 #### IPCInvokerTask_ActivateDeviceByIoT
 
 支付设备通过IOT方式直接激活设备
@@ -129,6 +130,7 @@ object Api {
 | 参数              | 说明 |
 | ----  | -------- |
 |  invokeToken    |调用凭证，用于后续操作|
+
 
 #### IPCInvokerTask_ActiveStatus
 
@@ -160,6 +162,7 @@ object Api {
 | 参数              | 说明 |
 | ----  | -------- |
 |oauthCode| 微信登录授权凭据，详细见[文档](https://developers.weixin.qq.com/doc/oplatform/Mobile_App/WeChat_Login/Development_Guide.html) |
+
 
 #### IPCInvokerTask_AuthorizeStatus
 
@@ -194,10 +197,10 @@ object Api {
 |authinfo |调用凭证。获取方式参见: [get_wxpayface_authinfo](https://pay.weixin.qq.com/wiki/doc/wxfacepay/develop/sdk-android.html#%E8%8E%B7%E5%8F%96%E8%B0%83%E7%94%A8%E5%87%AD%E8%AF%81-get-wxpayface-authinfo)|
 |ignore_update_pay_result |1 是否需要商户App更新支付结果|
 
-
 ##### 返回参数
 
 无参数
+
 
 #### IPCInvokerTask_AuthorizeByWxFacePay
 
@@ -225,6 +228,7 @@ object Api {
 
 无参数
 
+
 #### IPCInvokerTask_NotifyActivateDevice
 
 用于通知激活成功的callback
@@ -249,6 +253,7 @@ object Api {
 
 ##### 返回参数
 
+
 | 参数              | 说明 |
 | ----  | -------- |
 | msgBody | 推送消息的内容 |
@@ -271,6 +276,7 @@ object Api {
 ##### 返回参数
 
 无参数
+
 
 #### IPCInvokerTask_LaunchWxaAppByQrCode
 
@@ -322,6 +328,7 @@ object Api {
 |totalDuration|音轨长度，单位：ms|
 |pause|是否暂停|
 
+
 #### IPCInvokerTask_NotifyBackgroundMusic
 
 ##### 调用参数
@@ -351,6 +358,7 @@ object Api {
 
 无参数
 
+
 #### IPCInvokerTask_InitGlobalConfig
 
 设置Wmpf全局配置 现支持a.配置小程序登出or关闭行为
@@ -364,6 +372,7 @@ object Api {
 ##### 返回参数
 
 无参数
+
 
 ### TaskError 错误信息
 
