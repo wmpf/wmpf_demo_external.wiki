@@ -87,7 +87,6 @@ object Api {
 * [IPCInvokerTask_ManageBackgroundMusic](#IPCInvokerTask_ManageBackgroundMusic)
 * [IPCInvokerTask_NotifyBackgroundMusic](#IPCInvokerTask_NotifyBackgroundMusic)
 * [IPCInvokerTask_PreloadRuntime](#IPCInvokerTask_PreloadRuntime)
-* [IPCInvokerTask_InitGlobalConfig](#IPCInvokerTask_InitGlobalConfig)
 
 ### Task文档
 
@@ -357,22 +356,6 @@ object Api {
 ##### 返回参数
 
 无参数
-
-
-#### IPCInvokerTask_InitGlobalConfig
-
-设置Wmpf全局配置 现支持a.配置小程序登出or关闭行为
-
-##### 调用参数
-
-| 参数              | 说明 |
-| ----  | -------- |
-| globalConfigJson | json字符串格式: a.closeButtonActionType 控制点击关闭按钮行为 1为弹出登出or关闭选择框，2为直接登出，3直接关闭 |
-
-##### 返回参数
-
-无参数
-
 
 ### TaskError 错误信息
 
