@@ -63,6 +63,9 @@ Extra Data: key_scan_result_code_type：类型 string, 扫码类型，可选值Q
 ps:(重点)示例代码为了演示将该appsecret放于客户端，接入app应把该流程移到服务端，避免风险。
 <br>
 
+##### 12.小程序调用[WMPF调用通道](https://github.com/wmpf/wmpf_demo_external/wiki/WMPF-%E8%B0%83%E7%94%A8%E9%80%9A%E9%81%93(Invoke-Channel))相关接口后，Wmpf-Cli端未收到请求.
+检查是否在AndroidManifest中配置了相关provider.
+<br>
 
 #### 设备激活&硬件注册流程
 
