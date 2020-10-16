@@ -367,7 +367,16 @@ object Api {
 
 | 参数              | 说明 |
 | ----  | -------- |
-| globalConfigJson | 传入的配置json，具体配置见 com.tencent.wmpf.demo.Api#initGlobalConfig |
+| globalConfigJson | 传入的配置json，最大化的配置示例见下方 |
+
+uiZoom: 调整小程序原生ui的显示大小，可以设置为任意值，设置后下一次启动小程序生效，这里给出一组建议值`0.5, 0.75, 1.0, 1.25, 1.5, 1.75, 2.0`
+
+配置示例：
+```json
+{
+ "uiZoom": 1.0
+}
+```
 
 ##### 返回参数
 无参数
