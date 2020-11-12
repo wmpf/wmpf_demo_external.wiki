@@ -7,7 +7,7 @@
 
 传递文本内容到设备打印机服务
 
-**下面的参数只是示例，JSON会被透传到WMPF Client，供开发者使用**
+**下面的参数只是示例，JSON会被透传到WMPF Client，供开发者使用，JSON内容与字段不做格式要求，示例仅提供建议与参考**
 
 #### 调用参数
 
@@ -49,82 +49,86 @@
 |offset|int|偏移值，int类型。不传值默认为0|
 
 
+#### WMPF Client侧接收
 ##### 示例代码
 
 ```javascrip
-[
-  {
-    "type":"base_string",
-    "content":"北京微智全景信息技术有限公司",
-    "style": {
-        "fontSize":30,
-        "bold": 1
-    }
-    
-  },
-  {
-    "type":"base_string",
-    "content":"顾客信息",
-    "style": {
-        "fontSize":25,
-        "bold": 1
-    }
-    
-  },
-  {
-    "type":"both_side",
-    "content":{
-        "left": "顾客姓名",
-        "right": "Kommi"
-    },
-    "style": {
-        "fontSize":20,
-        "bold": 0
-    }
-    
-  },
-  {
-    "type":"base_string",
-    "content":"其他信息",
-    "style": {
-        "fontSize":25,
-        "bold": 1
-    }
-    
-  },
-  {
-    "type":"both_side",
-    "content":{
-        "left": "核销门店",
-        "right": "为你客407国道店"
-    },
-    "style": {
-        "fontSize":20,
-        "bold": 0
-    }
-    
-  },
-  {
-    "type":"both_side",
-    "content":{
-        "left": "核销码",
-        "right": "5665470281092409"
-    },
-    "style": {
-        "fontSize":20,
-        "bold": 0
-    }
-    
-  },
-  {
-    "type":"barcode",
-    "content": "5665470281092409",
-    "barCodeOption": {
-        "barWidth":"normal",
-    }
-    
-  }
-]
+wmpf.printer({
+      data: [ //data中的所有信息将会透传至业务方，对应到Intent Extra Data中的raw_data数据	
+        {
+          "type": "base_string",
+          "content": "XXXX信息技术有限公司",
+          "style": {
+            "fontSize": 30,
+            "bold": 1
+          }
+
+        },
+        {
+          "type": "base_string",
+          "content": "顾客信息",
+          "style": {
+            "fontSize": 25,
+            "bold": 1
+          }
+
+        },
+        {
+          "type": "both_side",
+          "content": {
+            "left": "顾客姓名",
+            "right": "Kommi"
+          },
+          "style": {
+            "fontSize": 20,
+            "bold": 0
+          }
+
+        },
+        {
+          "type": "base_string",
+          "content": "其他信息",
+          "style": {
+            "fontSize": 25,
+            "bold": 1
+          }
+
+        },
+        {
+          "type": "both_side",
+          "content": {
+            "left": "核销门店",
+            "right": "为你客407国道店"
+          },
+          "style": {
+            "fontSize": 20,
+            "bold": 0
+          }
+
+        },
+        {
+          "type": "both_side",
+          "content": {
+            "left": "核销码",
+            "right": "5665470281092409"
+          },
+          "style": {
+            "fontSize": 20,
+            "bold": 0
+          }
+
+        },
+        {
+          "type": "barcode",
+          "content": "5665470281092409",
+          "barCodeOption": {
+            "barWidth": "normal",
+          }
+
+        }
+
+      ]
+    })
 ```
 
 
