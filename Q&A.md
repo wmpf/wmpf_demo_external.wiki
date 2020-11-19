@@ -67,6 +67,10 @@ ps:(重点)示例代码为了演示将该appsecret放于客户端，接入app应
 检查是否在AndroidManifest中配置了相关provider.
 <br>
 
+##### 13.调用人脸登录接口AuthorizeByWxFacePay出现异常:
+A.检查人脸App版本是否正确; B.检查InitWxFacePayInfo入参是否正确,如appid,mchid等.
+<br>
+
 #### 设备激活&硬件注册流程
 
 ##### 1.mmiot_scdsa_sign怎么使用？
