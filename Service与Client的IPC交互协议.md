@@ -273,8 +273,8 @@ object Api {
 |forceRequestFullscreen|true则强制小程序全屏运行|
 |landscapeMode|WMPF1.0.1起支持 0:和微信行为保持一致;1:和微信行为保持一致，但允许在请求pageOrientation失败的情况下展示小程序;2:强制横屏并居中以16:9显示，忽略pageOrientation配置|
 |enterPictureInPicture|是否进入画中画模式|
-|displayId(1.0.4)|从Android DisplayManager中获取到的displayId，用于指定小程序显示的屏幕。在某些双屏设备上有用|
-|isForPreWarmLaunch(1.0.4)|true则为预热模式，意味着在后台启动小程序并缓存，以达到下次启动时无需初始化的效果。预热模式下只有 appId/path/appType/displayId 会生效，传入特定的displayId可以做到用指定屏幕的宽高来测量小程序的渲染内容|
+|displayId(1.0.4支持)|从Android DisplayManager中获取到的displayId，用于指定小程序显示的屏幕。在某些双屏设备上有用|
+|isForPreWarmLaunch(1.0.4支持)|true则为预热模式，意味着在后台启动小程序并缓存，以达到下次启动时无需初始化的效果。预热模式下只有 appId/path/appType/displayId 会生效，传入特定的displayId可以做到用指定屏幕的宽高来测量小程序的渲染内容|
 
 ##### 返回参数
 
