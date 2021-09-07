@@ -78,7 +78,6 @@ object Api {
 * [IPCInvokerTask_AuthorizeStatus](#IPCInvokerTask_AuthorizeStatus)
 * [IPCInvokerTask_InitWxFacePayInfo](#IPCInvokerTask_InitWxFacePayInfo)
 * [IPCInvokerTask_AuthorizeByWxFacePay](#IPCInvokerTask_AuthorizeByWxFacePay)
-* [IPCInvokerTask_NotifyActivateDevice](#IPCInvokerTask_NotifyActivateDevice)
 * [IPCInvokerTask_Deauthorize](#IPCInvokerTask_Deauthorize)
 * [IPCInovkerTask_SetPushMsgCallback](#IPCInovkerTask_SetPushMsgCallback)
 * [IPCInvokerTask_LaunchWxaApp](#IPCInvokerTask_LaunchWxaApp)
@@ -228,20 +227,6 @@ object Api {
 
 无参数
 
-
-#### IPCInvokerTask_NotifyActivateDevice
-
-用于通知激活成功的callback
-
-##### 调用参数
-
-无参数
-
-##### 返回参数
-
-| 参数              | 说明 |
-| ----  | -------- |
-|isActive| 是否已成功激活 |
 
 #### IPCInovkerTask_SetPushMsgCallback
 
