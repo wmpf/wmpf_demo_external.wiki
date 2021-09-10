@@ -1,5 +1,5 @@
-**我们强烈建议首先阅读[微信小程序硬件框架文档](https://developers.weixin.qq.com/doc/oplatform/Miniprogram_Frame/)
-，了解基本概念和流程**
+**文档已整理在[微信小程序硬件框架文档](https://developers.weixin.qq.com/doc/oplatform/Miniprogram_Frame/)
+，该wiki已归档处理，将不再更新**
 
 <img  width = "600" src="./image/arch_with_role.png" alt="架构图" align=center />
 
